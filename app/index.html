@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHawk — 48 Real Black Friday Deals Checked 27 Nov 2026</title>
+<meta name="description" content="DealHawk finds real Black Friday and Cyber Monday deals: 48 deals across 7 stores, each with sale price, usual price, discount, a really-a-deal signal with evidence, and the source that showed the price.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <h1><span class="hawk">DealHawk</span> — 48 Real Black Friday Deals, Ranked by True Discount</h1>
+    <p class="tagline">Every deal below was <b>found and checked by the maker on 27 Nov 2026</b> — sale price, usual price, discount, and an honest signal for whether it is really a deal.</p>
+    <p class="checked" id="checked-line">Prices checked 27 Nov 2026 from the deals sources named on each card.</p>
+  </header>
+
+  <section class="stats" id="stats" aria-label="Deal statistics"></section>
+
+  <section class="compare" id="compare" aria-label="Same product at different stores"></section>
+
+  <section class="filters" aria-label="Search and filters">
+    <div class="row">
+      <input id="q" type="search" placeholder="Search deals — try “beats”, “TV”, “vacuum”…" aria-label="Search deals">
+      <label for="min">Min discount</label>
+      <select id="min" aria-label="Minimum discount">
+        <option value="0">Any</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+        <option value="60">60% off or more</option>
+      </select>
+      <label for="sort">Sort by</label>
+      <select id="sort" aria-label="Sort deals">
+        <option value="discount">Biggest discount</option>
+        <option value="savings">Most dollars saved</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="price-desc">Highest price</option>
+      </select>
+    </div>
+    <div class="row"><div class="chips" id="store-chips"></div></div>
+    <div class="row"><div class="chips" id="cat-chips"></div></div>
+    <div class="row"><div class="chips" id="sig-chips"></div></div>
+  </section>
+
+  <p id="count">Showing 48 of 48 deals</p>
+  <main class="grid" id="grid"></main>
+
+  <footer>
+    <h2>How these prices were checked</h2>
+    <p>The maker read every price in this session, on 27 Nov 2026, from the deals source named on each card — PopSci, Tom's Guide, Mashable, 9to5Toys, Best Buy's own Black Friday release, Costco.com, Nintendo.com, TechRadar, The World Data, or BeeBulletin. No price was invented: where two trackers disagreed, the card says so in its evidence line. “View at” opens the store's own search for that exact product, because store product pages block automated price checks; the price itself was read from the named source.</p>
+    <h2>What the signal means</h2>
+    <p><b>NEW LOW</b> — the lowest price ever seen for that product, per the named source. <b>STRONG PRICE</b> — a deep cut (usually 30% or more) that trackers agree on. <b>ROUTINE SALE</b> — a real discount, but one this product sees often, or a small cut. Discounts are computed from the two prices on the card, so they always add up.</p>
+    <p>Black Friday runs 27 Nov 2026, Cyber Monday 30 Nov 2026. Prices can change after checking; the store listing is final. DealHawk is an independent finder, not affiliated with any store named here.</p>
+  </footer>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
